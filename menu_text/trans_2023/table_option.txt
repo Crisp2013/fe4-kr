@@ -51,7 +51,7 @@
 
 #WRITE(OptionsMenu, $E80D)
 // オートセーブ[X]
-오토　세이브[X]
+자동　저장[X]
 
 //POINTER #7 @ $E81E - STRING #7 @ $E8CC
 

@@ -82,25 +82,25 @@
 
 #WRITE(OptionsMenu, $9F1A7)
 // セーブ１[X]
-세이브１[X]
+저장１[X]
 
 //POINTER #14 @ $9F1AA - STRING #14 @ $9F214
 
 #WRITE(OptionsMenu, $9F1AA)
 // セーブ２[X]
-세이브２[X]
+저장２[X]
 
 //POINTER #15 @ $9F1AD - STRING #15 @ $9F21E
 
 #WRITE(OptionsMenu, $9F1AD)
 // セーブ３[X]
-세이브３[X]
+저장３[X]
 
 //POINTER #16 @ $9F1B0 - STRING #16 @ $9F228
 
 #WRITE(OptionsMenu, $9F1B0)
 // セーブ４[X]
-세이브４[X]
+저장４[X]
 
 //POINTER #17 @ $9F1B3 - STRING #17 @ $9F1EC
 
@@ -143,7 +143,7 @@
 빠르게[X]
 
 
-#JMP($9F051, $9F064)
+#JMP($9F051, $9F065)
 #W16($9F033)
 //ふつう　[X]
 보통　　[X]

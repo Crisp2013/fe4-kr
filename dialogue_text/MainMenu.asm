@@ -10,7 +10,7 @@ db EndText
 //offset 0xd9b89
 // 0xd9d89
 Dialogue_d9b89:
-.stringn "⑫ 기록하다⑫⑫"
+.stringn "⑫ 저장하다⑫⑫"
 db EndText
 
 //end 0xd9b95
@@ -50,7 +50,7 @@ db EndText
 //offset 0xd9bca
 // 0xd9dca
 Dialogue_d9bca:
-.stringn "기록⑫"
+.stringn "저장⑫"
 //구버전에서 보존으로 할것
 db EndText
 
